@@ -4,9 +4,9 @@
 #
 #    pip-compile requirements.in
 #
-boto3==1.43.126
+boto3==1.44.20
     # via -r requirements.in
-botocore==1.43.127
+botocore==1.44.23
     # via
     #   boto3
     #   s3transfer
